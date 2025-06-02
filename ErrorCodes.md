@@ -1,4 +1,4 @@
-# W65C02 (CPU)
+# W65C02 (CPU) 1000-1999
 
 ## 1000-1199: Allgemeine CPU-Fehler
 
